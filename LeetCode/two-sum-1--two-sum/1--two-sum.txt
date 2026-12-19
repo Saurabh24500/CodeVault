@@ -1,0 +1,7 @@
+Problem: 1. Two Sum
+Platform: LeetCode
+Problem ID: two-sum
+URL: https://leetcode.com/problems/two-sum/submissions/2220303591/
+
+Solution explanation:
+Add your approach and reasoning here.
